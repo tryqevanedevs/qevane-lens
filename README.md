@@ -1,3 +1,5 @@
+![Qevane Lens — Proof Beyond the Present](assets/readme-banner.svg)
+
 # Qevane Lens
 
 **Proof Beyond the Present**
