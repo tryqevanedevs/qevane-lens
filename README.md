@@ -61,3 +61,16 @@ npm run validate
 ```
 
 Validation includes JavaScript syntax, local asset checks, canonical JSON serialization, SHA-256 comparison against Node crypto, tamper detection and RPC response normalization. Node.js 20+ and Python 3 are required. These are local/static and isolated unit checks, not browser end-to-end tests or live RPC verification.
+
+## Qevane ecosystem
+
+The companion repositories provide initial local engineering implementations and a shared State Capsule wire format. The Lens V2.2 frontend is not yet connected to a deployed backend.
+
+- [Qevane core](https://github.com/tryqevanedevs/Qevane-core)
+- [Qevane protocol](https://github.com/tryqevanedevs/Qevane-protocol)
+- [Qevane verifier](https://github.com/tryqevanedevs/Qevane-verifier)
+- [Qevane indexer](https://github.com/tryqevanedevs/Qevane-indexer)
+- [Qevane sdk](https://github.com/tryqevanedevs/Qevane-sdk)
+- [Qevane archive](https://github.com/tryqevanedevs/Qevane-archive)
+- [Qevane contracts](https://github.com/tryqevanedevs/Qevane-contracts)
+- [Qevane docs](https://github.com/tryqevanedevs/Qevane-docs)
