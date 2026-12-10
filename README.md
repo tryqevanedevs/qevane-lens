@@ -11,10 +11,10 @@ Qevane Lens is a historical intelligence and evidence workspace designed to expl
 ## $QEVA — Official contract address
 
 - **Token:** Qevane ($QEVA)
-- **Contract address:** Not published
+- **Contract address:** `0x855ffd86e147a57a2894fa5bd41b80ccfd15f389`
 - **Official website:** [qevane.com](https://qevane.com)
 
-The official contract address has not been published. No active token utility is asserted.
+Address supplied by the project owner. This reference does not establish active token utility or validate the contract on-chain.
 
 ## Product workspace
 
@@ -62,7 +62,7 @@ The project owner has confirmed publication of the Lens V2.2 website at [qevane.
 
 The current baseline is **V2.2**. The interface and local evidence workflow are implemented. The read-only RPC adapter attempts to retrieve network observations at runtime; live connectivity is not independently verified. Synthetic examples remain identified as such. SHA-256 checks package integrity, not blockchain proof validity. Full state-proof verification, distributed retention, settlement, and token utility remain engineering work. See [implementation notes](docs/IMPLEMENTATION.md).
 
-Official X: [@QevaneLens](https://x.com/QevaneLens). Contract address is not configured.
+Official X: [@QevaneLens](https://x.com/QevaneLens). Official contract address: `0x855ffd86e147a57a2894fa5bd41b80ccfd15f389`.
 
 ## Source validation
 
