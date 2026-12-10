@@ -1,0 +1,10 @@
+# Runtime source is maintained in this repository, even when compact.
+app.js text eol=lf linguist-generated=false linguist-detectable=true linguist-language=JavaScript
+style.css text eol=lf linguist-generated=false linguist-detectable=true linguist-language=CSS
+index.html text eol=lf linguist-generated=false linguist-detectable=true
+tests/*.cjs text eol=lf linguist-detectable=true
+*.py text eol=lf
+*.md text eol=lf
+*.png binary
+*.webp binary
+assets/*.svg linguist-detectable=false

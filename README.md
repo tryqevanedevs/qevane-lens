@@ -6,6 +6,8 @@
 
 Qevane Lens is a historical intelligence and evidence workspace designed to explore blockchain states, compare historical observations, construct portable evidence packages, and inspect their integrity.
 
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-Responsive-563D7C) ![Web%20Crypto](https://img.shields.io/badge/Web%20Crypto-SHA--256-30363D) ![Version](https://img.shields.io/badge/Version-2.2.0-30363D)
+
 ## Product workspace
 
 - **Explore** — historical timeline, optical state visualization, and comparison tools
@@ -24,6 +26,13 @@ assets/          Original branding assets
 docs/            Engineering and implementation notes
 tests/           Static source validation
 ```
+
+## Engineering documentation
+
+- [Architecture and trust boundaries](docs/ARCHITECTURE.md)
+- [Implementation notes](docs/IMPLEMENTATION.md)
+- [Changelog](docs/CHANGELOG.md)
+- [Contribution workflow](CONTRIBUTING.md)
 
 ## Local development
 
@@ -48,8 +57,7 @@ Official X: [@QevaneLens](https://x.com/QevaneLens). Contract address is not con
 ## Source validation
 
 ```sh
-node --check app.js
-python3 tests/check_source.py
+npm run validate
 ```
 
-These checks validate static source structure, not runtime browser compatibility or RPC availability.
+Validation includes JavaScript syntax, local asset checks, canonical JSON serialization, SHA-256 comparison against Node crypto, tamper detection and RPC response normalization. Node.js 20+ and Python 3 are required. These are local/static and isolated unit checks, not browser end-to-end tests or live RPC verification.
