@@ -74,3 +74,5 @@ The companion repositories provide initial local engineering implementations and
 - [Qevane archive](https://github.com/tryqevanedevs/Qevane-archive)
 - [Qevane contracts](https://github.com/tryqevanedevs/Qevane-contracts)
 - [Qevane docs](https://github.com/tryqevanedevs/Qevane-docs)
+
+Official project domain: [qevane.com](https://qevane.com) (hosting configuration pending).
