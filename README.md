@@ -46,7 +46,9 @@ Open `http://localhost:8080`. A secure context (HTTPS or localhost) is recommend
 
 ## Deployment
 
-GitHub Pages can serve this static application from the root of `main`. Enable Pages in the repository settings when publication is approved. Do not publish a development branch by default.
+The project owner has confirmed publication of the Lens V2.2 website at [qevane.com](https://qevane.com). GitHub Pages serves the approved static frontend from `main`; the production backend integration remains separate.
+
+[Developer portal source](https://github.com/tryqevanedevs/Qevane-docs) · Intended hostname: `docs.qevane.com` (activation pending).
 
 ## Implementation status
 
@@ -75,4 +77,4 @@ The companion repositories provide initial local engineering implementations and
 - [Qevane contracts](https://github.com/tryqevanedevs/Qevane-contracts)
 - [Qevane docs](https://github.com/tryqevanedevs/Qevane-docs)
 
-Official project domain: [qevane.com](https://qevane.com) (hosting configuration pending).
+Official project domain: [qevane.com](https://qevane.com).
