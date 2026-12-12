@@ -4,7 +4,6 @@
 Static HTML, CSS and native JavaScript with Canvas/CSS optical geometry. No package installation or build step is required. Use HTTPS or localhost for native Web Crypto. The application uses original branding assets, with the logo prepared for transparent placement.
 
 ## Configuration
-- Set `CONTRACT_ADDRESS` in app.js only after the official address is confirmed.
 - The X popup links to https://x.com/QevaneLens.
 - The read-only RPC adapter checks the configured chain ID and public endpoints; live availability, CORS and historical support must be validated on the actual host.
 - The timeline samples observed blocks; it does not aggregate all activity or guarantee complete historical coverage.

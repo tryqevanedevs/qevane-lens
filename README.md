@@ -8,14 +8,6 @@ Qevane Lens is a historical intelligence and evidence workspace designed to expl
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-Responsive-563D7C) ![Web%20Crypto](https://img.shields.io/badge/Web%20Crypto-SHA--256-30363D) ![Version](https://img.shields.io/badge/Version-2.2.0-30363D)
 
-## $QEVA — Official contract address
-
-- **Token:** Qevane ($QEVA)
-- **Contract address:** `0x855ffd86e147a57a2894fa5bd41b80ccfd15f389`
-- **Official website:** [qevane.com](https://qevane.com)
-
-Address supplied by the project owner. This reference does not establish active token utility or validate the contract on-chain.
-
 ## Product workspace
 
 - **Explore** — historical timeline, optical state visualization, and comparison tools
@@ -62,7 +54,7 @@ The project owner has confirmed publication of the Lens V2.2 website at [qevane.
 
 The current baseline is **V2.2**. The interface and local evidence workflow are implemented. The read-only RPC adapter attempts to retrieve network observations at runtime; live connectivity is not independently verified. Synthetic examples remain identified as such. SHA-256 checks package integrity, not blockchain proof validity. Full state-proof verification, distributed retention, settlement, and token utility remain engineering work. See [implementation notes](docs/IMPLEMENTATION.md).
 
-Official X: [@QevaneLens](https://x.com/QevaneLens). Official contract address: `0x855ffd86e147a57a2894fa5bd41b80ccfd15f389`.
+Official X: [@QevaneLens](https://x.com/QevaneLens).
 
 ## Source validation
 
