@@ -4,6 +4,8 @@
 
 **Proof Beyond the Present**
 
+Building on [@Enter_Elysium](https://x.com/Enter_Elysium).
+
 Qevane Lens is a historical intelligence and evidence workspace designed to explore blockchain states, compare historical observations, construct portable evidence packages, and inspect their integrity.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-Responsive-563D7C) ![Web%20Crypto](https://img.shields.io/badge/Web%20Crypto-SHA--256-30363D) ![Version](https://img.shields.io/badge/Version-2.2.0-30363D)
