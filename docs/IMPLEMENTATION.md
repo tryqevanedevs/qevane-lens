@@ -16,3 +16,7 @@ Run `node --check app.js` and `python3 tests/check_source.py`. The approved base
 
 ## Deployment
 Use GitHub Pages from main/root when publication is authorized. Keep development changes separate from the approved baseline.
+
+## Public token identity
+
+The official project-provided `$QEVANE` address is `0x0311ffdbbfcb1df9442f323ea6e7574b85e5a123`. The CA popup uses `CONTRACT_ADDRESS` in `app.js`; update the static fallback in `index.html` together with that configuration. The reference is not an on-chain validation.

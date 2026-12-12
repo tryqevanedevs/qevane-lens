@@ -10,6 +10,14 @@ Qevane Lens is a historical intelligence and evidence workspace designed to expl
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black) ![CSS](https://img.shields.io/badge/CSS-Responsive-563D7C) ![Web%20Crypto](https://img.shields.io/badge/Web%20Crypto-SHA--256-30363D) ![Version](https://img.shields.io/badge/Version-2.2.0-30363D)
 
+## $QEVANE — Official contract address
+
+- **Token:** Qevane ($QEVANE)
+- **Contract address:** `0x0311ffdbbfcb1df9442f323ea6e7574b85e5a123`
+- **Official website:** [qevane.com](https://qevane.com)
+
+Address supplied by the project owner; on-chain deployment and active token utility are not independently verified.
+
 ## Product workspace
 
 - **Explore** — historical timeline, optical state visualization, and comparison tools
